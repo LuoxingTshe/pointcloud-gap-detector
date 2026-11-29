@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pointcloud-gap-detector"
+version = "0.4.1"
+description = "Surface gap screening for terrestrial point clouds with Rhino 3DM output"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["laspy[lazrs]>=2.5", "matplotlib>=3.8", "numpy>=1.26", "scipy>=1.11", "pye57>=0.4.18", "rhino3dm>=8.35"]
+
+[project.scripts]
+pointcloud-gap = "pointcloud_gap_detector.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["pointcloud_gap_detector*"]
+
+
